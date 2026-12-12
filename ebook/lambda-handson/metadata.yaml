@@ -1,0 +1,19 @@
+---
+title:
+  - type: main
+    text: "手を動かして学ぶ AWS Lambda アプリケーション開発"
+  - type: subtitle
+    text: "サーバーレスTODOアプリで身につける実践ハンズオン"
+creator:
+  - role: author
+    text: "Lambda ハンズオン編集部"
+lang: ja-JP
+date: "2026-12"
+rights: "© 2026"
+description: "AWS Lambda、API Gateway、DynamoDB、Cognito、S3、SQS、EventBridge を組み合わせ、サーバーレスなTODOアプリを一から作りながら、設計・テスト・監視・CI/CD までを学ぶハンズオン書籍。"
+subject: "AWS Lambda; Serverless; AWS SAM; Node.js"
+page-progression-direction: ltr
+cover-image: assets/cover.jpg
+css: style.css
+toc-title: "目次"
+---
